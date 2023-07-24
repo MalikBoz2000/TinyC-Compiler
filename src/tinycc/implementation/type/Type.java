@@ -16,5 +16,7 @@ public abstract class Type {
 	 */
 	@Override
 	public abstract String toString();
+	public abstract boolean complType();
+	public abstract Type getTy();
 
 }
