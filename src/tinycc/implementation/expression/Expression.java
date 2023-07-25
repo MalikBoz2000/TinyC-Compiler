@@ -27,6 +27,4 @@ public abstract class Expression {
 	
 
 
-	//public abstract Type getType();
-
 }
